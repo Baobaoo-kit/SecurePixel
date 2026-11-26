@@ -1,0 +1,54 @@
+# ============================================================
+# SecurePixel — .gitignore
+# ============================================================
+
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+.env
+
+# --- PyInstaller build output ---
+build/
+dist/
+*.spec
+
+# --- Data lokal pengguna (riwayat sesi, statistik) ---
+# Berisi nama file & timestamp aktivitas lokal — tidak perlu di-repo
+data/
+*.json
+
+# --- File gambar uji & stego hasil pengujian ---
+tests/test_images/
+tests/*.png
+tests/*.jpg
+*.stego.png
+
+# --- Cache pytest & coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- IDE & editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS artifacts ---
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# --- Log & temporary files ---
+*.log
+*.tmp
+*.bak
